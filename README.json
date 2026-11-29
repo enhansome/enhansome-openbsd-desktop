@@ -19,7 +19,7 @@
             "open_issues": 352,
             "owner": "baskerville",
             "repo": "bspwm",
-            "stars": 8340,
+            "stars": 8341,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:29.222Z"
@@ -40,7 +40,7 @@
             "open_issues": 34,
             "owner": "conformal",
             "repo": "spectrwm",
-            "stars": 1418,
+            "stars": 1419,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:29.222Z"
@@ -67,7 +67,7 @@
             "open_issues": 1,
             "owner": "jarun",
             "repo": "nnn",
-            "stars": 22150,
+            "stars": 22155,
             "topics": [
               "android",
               "batch-rename",
@@ -109,7 +109,7 @@
             "open_issues": 76,
             "owner": "gokcehan",
             "repo": "lf",
-            "stars": 9606,
+            "stars": 9610,
             "topics": [
               "file-manager",
               "terminal"
@@ -156,11 +156,11 @@
             "id": 365005377,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T09:00:30Z",
+            "last_commit": "2026-11-28T11:20:16Z",
             "open_issues": 626,
             "owner": "aristocratos",
             "repo": "btop",
-            "stars": 35548,
+            "stars": 35575,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:29.222Z"
@@ -181,7 +181,7 @@
             "open_issues": 57,
             "owner": "imsnif",
             "repo": "bandwhich",
-            "stars": 12137,
+            "stars": 12148,
             "topics": [
               "bandwidth",
               "cli",
@@ -213,7 +213,7 @@
             "open_issues": 341,
             "owner": "junegunn",
             "repo": "fzf",
-            "stars": 84527,
+            "stars": 84641,
             "topics": [
               "bash",
               "cli",
@@ -242,10 +242,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 82,
+            "open_issues": 85,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70402,
+            "stars": 70529,
             "topics": [
               "cli",
               "command-line",
@@ -273,11 +273,11 @@
             "id": 130464961,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T11:50:12Z",
-            "open_issues": 565,
+            "last_commit": "2026-11-28T07:35:47Z",
+            "open_issues": 564,
             "owner": "sharkdp",
             "repo": "bat",
-            "stars": 61533,
+            "stars": 61610,
             "topics": [
               "cli",
               "command-line",
@@ -303,11 +303,11 @@
             "id": 36836475,
             "language": "C",
             "license": "ISC",
-            "last_commit": "2026-11-27T16:34:19Z",
-            "open_issues": 30,
+            "last_commit": "2026-11-29T12:31:34Z",
+            "open_issues": 27,
             "owner": "tmux",
             "repo": "tmux",
-            "stars": 50600,
+            "stars": 50689,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:29.222Z"
@@ -324,11 +324,11 @@
             "id": 90793418,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T04:28:35Z",
-            "open_issues": 205,
+            "last_commit": "2026-11-28T05:36:44Z",
+            "open_issues": 200,
             "owner": "sharkdp",
             "repo": "fd",
-            "stars": 45235,
+            "stars": 45287,
             "topics": [
               "cli",
               "command-line",
@@ -355,11 +355,11 @@
             "id": 245166720,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-25T22:20:39Z",
+            "last_commit": "2026-11-29T09:36:07Z",
             "open_issues": 166,
             "owner": "ajeetdsouza",
             "repo": "zoxide",
-            "stars": 40805,
+            "stars": 40855,
             "topics": [
               "autojump",
               "bash",
@@ -397,11 +397,11 @@
             "id": 340181518,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-26T15:39:16Z",
-            "open_issues": 140,
+            "last_commit": "2026-11-29T01:22:53Z",
+            "open_issues": 143,
             "owner": "fastfetch-cli",
             "repo": "fastfetch",
-            "stars": 25487,
+            "stars": 25497,
             "topics": [
               "bsdfetch",
               "command-line",
@@ -430,10 +430,10 @@
             "language": "Rust",
             "license": "EUPL-1.2",
             "last_commit": "2026-08-06T19:53:22Z",
-            "open_issues": 495,
+            "open_issues": 497,
             "owner": "eza-community",
             "repo": "eza",
-            "stars": 24085,
+            "stars": 24138,
             "topics": [
               "color",
               "command-line",
@@ -454,7 +454,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:56:27.674Z",
+    "last_updated": "2026-11-29T15:49:26.166Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome applications, software, tools, and resources for using OpenBSD as a daily driver.",
